@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BikeParts.Api/BikeParts.Api.csproj" />
+  <Project Path="BikeParts.Application/BikeParts.Application.csproj" />
+  <Project Path="BikeParts.Domain/BikeParts.Domain.csproj" />
+  <Project Path="BikeParts.Infrastructure/BikeParts.Infrastructure.csproj" />
+</Solution>
